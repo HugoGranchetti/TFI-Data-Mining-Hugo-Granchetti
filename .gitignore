@@ -1,0 +1,15 @@
+# Datos de entrada (el JSON de ClinicalTrials.gov pesa ~1,8 GB: se descarga aparte)
+data/
+
+# Archivos intermedios pesados que el notebook regenera
+salidas/*.parquet
+
+# Entorno y archivos temporales
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
+~$*.xlsx
+.DS_Store
+Thumbs.db
