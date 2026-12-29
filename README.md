@@ -17,7 +17,7 @@ excluyen a las personas de 65 años o más:
 ├── Granchetti - Notebook TFI.ipynb   Notebook con todos los análisis, en el orden de Materiales y Métodos
 ├── requirements.txt                  Versiones de los paquetes con las que se corrió el TFI
 ├── docs/
-│   └── guia_anotacion.pdf            Guía de anotación de los dominios de exclusión implícita
+│   └── Guía de anotación - Validación de las reglas en 100 ensayos.pdf            Guía de anotación de los dominios de exclusión implícita
 ├── salidas/                          Tablas, planillas de anotación y versiones generadas por el notebook
 │   └── figuras/                      Figuras del TFI
 └── data/                             No se incluye: ahí va la descarga de ClinicalTrials.gov (ver abajo)
