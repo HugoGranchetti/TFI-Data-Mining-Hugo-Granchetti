@@ -1,0 +1,64 @@
+﻿,OR (edad máxima más alta),IC95_inf,IC95_sup,p
+"C(area, Treatment(reference='Oncología'))[T.Cardiología]",1.137,1.046,1.236,0.003
+"C(area, Treatment(reference='Oncología'))[T.Dermatología / Alergia]",0.687,0.626,0.754,0.0
+"C(area, Treatment(reference='Oncología'))[T.Dolor / Anestesia]",0.457,0.408,0.513,0.0
+"C(area, Treatment(reference='Oncología'))[T.Ginecología / Obstetricia]",0.387,0.353,0.425,0.0
+"C(area, Treatment(reference='Oncología'))[T.Hematología]",0.983,0.865,1.116,0.787
+"C(area, Treatment(reference='Oncología'))[T.Infecciosa / Vacunas]",1.09,1.013,1.174,0.022
+"C(area, Treatment(reference='Oncología'))[T.Inmunología / Reumatología]",0.86,0.77,0.96,0.007
+"C(area, Treatment(reference='Oncología'))[T.Metabólica / Endócrina]",0.554,0.512,0.6,0.0
+"C(area, Treatment(reference='Oncología'))[T.Neurología / Psiquiatría]",0.397,0.372,0.424,0.0
+"C(area, Treatment(reference='Oncología'))[T.Oftalmología]",1.859,1.643,2.103,0.0
+"C(area, Treatment(reference='Oncología'))[T.Otro]",0.52,0.483,0.56,0.0
+"C(area, Treatment(reference='Oncología'))[T.Respiratoria]",1.077,0.963,1.204,0.194
+"C(area, Treatment(reference='Oncología'))[T.Uronefrología / Hepática]",0.627,0.568,0.693,0.0
+"C(sponsor_clase, Treatment(reference='Industria'))[T.Gobierno EE. UU.]",0.888,0.706,1.116,0.308
+"C(sponsor_clase, Treatment(reference='Industria'))[T.NIH]",0.563,0.48,0.661,0.0
+"C(sponsor_clase, Treatment(reference='Industria'))[T.Otro]",0.661,0.389,1.122,0.125
+"C(sponsor_clase, Treatment(reference='Industria'))[T.Otro (académico/hospital)]",0.638,0.609,0.669,0.0
+"C(sponsor_clase, Treatment(reference='Industria'))[T.Otro gobierno]",0.539,0.478,0.608,0.0
+"C(sponsor_clase, Treatment(reference='Industria'))[T.Red]",0.515,0.447,0.593,0.0
+"C(fase_cat, Treatment(reference='III'))[T.II/III]",0.734,0.698,0.771,0.0
+"C(proposito, Treatment(reference='TREATMENT'))[T.BASIC_SCIENCE]",0.469,0.367,0.599,0.0
+"C(proposito, Treatment(reference='TREATMENT'))[T.DIAGNOSTIC]",1.549,1.331,1.803,0.0
+"C(proposito, Treatment(reference='TREATMENT'))[T.HEALTH_SERVICES_RESEARCH]",0.789,0.589,1.056,0.111
+"C(proposito, Treatment(reference='TREATMENT'))[T.No informado]",1.224,1.007,1.49,0.043
+"C(proposito, Treatment(reference='TREATMENT'))[T.OTHER]",0.849,0.698,1.032,0.101
+"C(proposito, Treatment(reference='TREATMENT'))[T.Otro]",0.979,0.417,2.296,0.961
+"C(proposito, Treatment(reference='TREATMENT'))[T.PREVENTION]",0.87,0.816,0.927,0.0
+"C(proposito, Treatment(reference='TREATMENT'))[T.SCREENING]",0.542,0.351,0.836,0.006
+"C(proposito, Treatment(reference='TREATMENT'))[T.SUPPORTIVE_CARE]",1.238,1.085,1.413,0.002
+"C(asignacion, Treatment(reference='RANDOMIZED'))[T.NA]",0.87,0.767,0.987,0.03
+"C(asignacion, Treatment(reference='RANDOMIZED'))[T.NON_RANDOMIZED]",0.907,0.817,1.006,0.066
+"C(asignacion, Treatment(reference='RANDOMIZED'))[T.No informado]",1.875,1.479,2.377,0.0
+"C(modelo_intervencion, Treatment(reference='PARALLEL'))[T.CROSSOVER]",0.885,0.802,0.976,0.014
+"C(modelo_intervencion, Treatment(reference='PARALLEL'))[T.FACTORIAL]",0.963,0.827,1.12,0.623
+"C(modelo_intervencion, Treatment(reference='PARALLEL'))[T.No informado]",1.101,0.908,1.334,0.328
+"C(modelo_intervencion, Treatment(reference='PARALLEL'))[T.SEQUENTIAL]",0.996,0.789,1.257,0.972
+"C(modelo_intervencion, Treatment(reference='PARALLEL'))[T.SINGLE_GROUP]",1.12,1.007,1.245,0.037
+"C(enmascaramiento, Treatment(reference='NONE'))[T.DOUBLE]",0.863,0.815,0.914,0.0
+"C(enmascaramiento, Treatment(reference='NONE'))[T.No informado]",0.849,0.684,1.053,0.136
+"C(enmascaramiento, Treatment(reference='NONE'))[T.QUADRUPLE]",0.881,0.832,0.932,0.0
+"C(enmascaramiento, Treatment(reference='NONE'))[T.SINGLE]",0.947,0.88,1.019,0.144
+"C(enmascaramiento, Treatment(reference='NONE'))[T.TRIPLE]",0.832,0.776,0.893,0.0
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.BEHAVIORAL]",1.032,0.91,1.171,0.621
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.BIOLOGICAL]",0.726,0.676,0.779,0.0
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.COMBINATION_PRODUCT]",0.737,0.607,0.895,0.002
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.DEVICE]",1.243,1.131,1.366,0.0
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.DIAGNOSTIC_TEST]",2.174,1.247,3.79,0.006
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.DIETARY_SUPPLEMENT]",0.643,0.561,0.737,0.0
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.GENETIC]",0.749,0.462,1.213,0.24
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.OTHER]",1.194,1.057,1.349,0.004
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.PROCEDURE]",0.929,0.851,1.013,0.096
+"C(tipo_intervencion, Treatment(reference='DRUG'))[T.RADIATION]",0.945,0.801,1.115,0.503
+"C(fda_droga, Treatment(reference='No informado'))[T.No]",0.884,0.827,0.945,0.0
+"C(fda_droga, Treatment(reference='No informado'))[T.Sí]",1.103,1.027,1.186,0.007
+"C(dmc, Treatment(reference='Sí'))[T.No]",0.957,0.917,0.998,0.042
+"C(dmc, Treatment(reference='Sí'))[T.No informado]",0.879,0.834,0.926,0.0
+"C(sede_eeuu_cat, Treatment(reference='No'))[T.Sí]",1.467,1.401,1.537,0.0
+anio_inicio_z,1.027,0.994,1.061,0.113
+duracion_meses_z,0.998,0.977,1.02,0.856
+enrolamiento_z,1.128,1.105,1.151,0.0
+n_condiciones_z,1.078,1.058,1.099,0.0
+n_intervenciones_z,0.969,0.949,0.989,0.002
+n_outcomes_prim_z,0.962,0.944,0.98,0.0

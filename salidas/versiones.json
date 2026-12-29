@@ -1,0 +1,16 @@
+{
+  "python": "3.11.5",
+  "sistema": "Windows-10-10.0.26300-SP0",
+  "fecha_descarga": "2026-11-08",
+  "pandas": "2.0.3",
+  "numpy": "1.24.4",
+  "pyarrow": "11.0.0",
+  "ijson": "no instalado",
+  "scikit-learn": "1.3.0",
+  "statsmodels": "0.14.0",
+  "scipy": "1.11.1",
+  "shap": "0.49.1",
+  "matplotlib": "3.7.2",
+  "openpyxl": "3.0.10",
+  "patsy": "0.5.3"
+}

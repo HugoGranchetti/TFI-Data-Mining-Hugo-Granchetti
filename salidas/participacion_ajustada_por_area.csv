@@ -1,0 +1,9 @@
+﻿variable,exposición,estimación,n,coef,IC95_inf,IC95_sup,p,unidad
+base_pct_65mas,y_excl_implicita,cruda,2689,6.83,4.88,8.77,5.8592639807402656e-12,puntos porcentuales
+base_pct_65mas,y_excl_implicita,ajustada por área,2689,4.48,2.58,6.39,3.932187347455486e-06,puntos porcentuales
+base_pct_65mas,indice_implicito,cruda,2689,2.75,2.08,3.41,5.490902076364809e-16,puntos porcentuales
+base_pct_65mas,indice_implicito,ajustada por área,2689,1.44,0.78,2.11,2.2525625461784302e-05,puntos porcentuales
+base_edad_media,y_excl_implicita,cruda,8599,4.36,3.78,4.95,1.852828699196256e-48,años
+base_edad_media,y_excl_implicita,ajustada por área,8599,2.8,2.23,3.37,6.2838754445703285e-22,años
+base_edad_media,indice_implicito,cruda,8599,1.73,1.49,1.96,3.641440641164423e-47,años
+base_edad_media,indice_implicito,ajustada por área,8599,1.06,0.83,1.29,1.4777127020658084e-19,años

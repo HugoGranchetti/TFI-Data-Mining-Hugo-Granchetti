@@ -1,0 +1,5 @@
+﻿variable,grupo,Sin exclusión (mediana [RIC]),Con exclusión (mediana [RIC]),p (Mann-Whitney)
+base_pct_65mas,y_excl_edad,16.7 [1.5–41.7] n=2689,0.0 [0.0–0.0] n=411,4.8663579445261864e-147
+base_edad_media,y_excl_edad,54.6 [44.4–62.2] n=8599,30.0 [17.0–37.7] n=1017,0.0
+base_pct_65mas,y_excl_implicita,10.5 [0.8–33.3] n=1055,21.1 [2.3–44.9] n=1634,6.446825177361638e-11
+base_edad_media,y_excl_implicita,50.3 [41.4–60.2] n=3146,56.4 [47.0–62.8] n=5453,1.507853537478527e-53

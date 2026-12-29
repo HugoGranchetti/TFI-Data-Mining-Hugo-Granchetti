@@ -1,0 +1,64 @@
+﻿,OR principal,OR sensibilidad,cambio %
+area: Cardiología (vs 'Oncología'),0.59,0.6,2.0
+area: Dermatología / Alergia (vs 'Oncología'),2.62,2.86,9.0
+area: Dolor / Anestesia (vs 'Oncología'),3.38,3.52,4.0
+area: Ginecología / Obstetricia (vs 'Oncología'),6.87,2.52,-63.0
+area: Hematología (vs 'Oncología'),1.82,1.74,-4.0
+area: Infecciosa / Vacunas (vs 'Oncología'),1.85,2.0,8.0
+area: Inmunología / Reumatología (vs 'Oncología'),1.06,1.14,8.0
+area: Metabólica / Endócrina (vs 'Oncología'),1.86,1.96,5.0
+area: Neurología / Psiquiatría (vs 'Oncología'),3.05,3.3,8.0
+area: Oftalmología (vs 'Oncología'),0.83,0.92,11.0
+area: Otro (vs 'Oncología'),3.54,3.43,-3.0
+area: Respiratoria (vs 'Oncología'),0.87,0.95,9.0
+area: Uronefrología / Hepática (vs 'Oncología'),1.12,1.03,-8.0
+sponsor_clase: Gobierno EE. UU. (vs 'Industria'),0.87,0.89,2.0
+sponsor_clase: NIH (vs 'Industria'),3.07,3.01,-2.0
+sponsor_clase: Otro (vs 'Industria'),1.65,1.48,-10.0
+sponsor_clase: Otro (académico/hospital) (vs 'Industria'),2.04,2.0,-2.0
+sponsor_clase: Otro gobierno (vs 'Industria'),2.53,2.35,-7.0
+sponsor_clase: Red (vs 'Industria'),3.9,3.91,0.0
+fase_cat: II/III (vs 'III'),1.33,1.32,-1.0
+proposito: BASIC_SCIENCE (vs 'TREATMENT'),1.91,1.86,-3.0
+proposito: DIAGNOSTIC (vs 'TREATMENT'),0.81,0.83,2.0
+proposito: HEALTH_SERVICES_RESEARCH (vs 'TREATMENT'),2.14,2.16,1.0
+proposito: No informado (vs 'TREATMENT'),1.16,1.11,-4.0
+proposito: OTHER (vs 'TREATMENT'),1.49,1.47,-1.0
+proposito: Otro (vs 'TREATMENT'),1.91,0.61,-68.0
+proposito: PREVENTION (vs 'TREATMENT'),1.87,1.83,-2.0
+proposito: SCREENING (vs 'TREATMENT'),1.17,0.98,-16.0
+proposito: SUPPORTIVE_CARE (vs 'TREATMENT'),1.29,1.24,-4.0
+asignacion: NA (vs 'RANDOMIZED'),1.29,1.38,7.0
+asignacion: NON_RANDOMIZED (vs 'RANDOMIZED'),1.6,1.68,5.0
+asignacion: No informado (vs 'RANDOMIZED'),0.91,0.88,-3.0
+modelo_intervencion: CROSSOVER (vs 'PARALLEL'),1.22,1.31,7.0
+modelo_intervencion: FACTORIAL (vs 'PARALLEL'),0.96,0.97,1.0
+modelo_intervencion: No informado (vs 'PARALLEL'),0.83,0.87,5.0
+modelo_intervencion: SEQUENTIAL (vs 'PARALLEL'),1.37,1.43,4.0
+modelo_intervencion: SINGLE_GROUP (vs 'PARALLEL'),1.01,1.0,-1.0
+enmascaramiento: DOUBLE (vs 'NONE'),1.14,1.22,7.0
+enmascaramiento: No informado (vs 'NONE'),1.08,1.04,-4.0
+enmascaramiento: QUADRUPLE (vs 'NONE'),0.98,1.02,4.0
+enmascaramiento: SINGLE (vs 'NONE'),1.16,1.16,0.0
+enmascaramiento: TRIPLE (vs 'NONE'),1.2,1.29,8.0
+tipo_intervencion: BEHAVIORAL (vs 'DRUG'),0.97,1.04,7.0
+tipo_intervencion: BIOLOGICAL (vs 'DRUG'),1.8,1.95,8.0
+tipo_intervencion: COMBINATION_PRODUCT (vs 'DRUG'),1.33,1.3,-2.0
+tipo_intervencion: DEVICE (vs 'DRUG'),0.79,0.82,4.0
+tipo_intervencion: DIAGNOSTIC_TEST (vs 'DRUG'),0.46,0.47,2.0
+tipo_intervencion: DIETARY_SUPPLEMENT (vs 'DRUG'),1.62,1.67,3.0
+tipo_intervencion: GENETIC (vs 'DRUG'),2.0,1.88,-6.0
+tipo_intervencion: OTHER (vs 'DRUG'),0.84,0.92,10.0
+tipo_intervencion: PROCEDURE (vs 'DRUG'),1.03,1.07,4.0
+tipo_intervencion: RADIATION (vs 'DRUG'),0.5,0.56,12.0
+fda_droga: No (vs 'No informado'),1.0,1.04,4.0
+fda_droga: Sí (vs 'No informado'),0.95,0.96,1.0
+dmc: No (vs 'Sí'),0.95,0.92,-3.0
+dmc: No informado (vs 'Sí'),1.02,1.04,2.0
+sede_eeuu_cat: Sí (vs 'No'),0.85,0.87,2.0
+anio_inicio_z,0.93,0.91,-2.0
+duracion_meses_z,0.98,1.0,2.0
+enrolamiento_z,0.86,0.82,-5.0
+n_condiciones_z,0.97,0.98,1.0
+n_intervenciones_z,1.13,1.15,2.0
+n_outcomes_prim_z,1.1,1.1,0.0
